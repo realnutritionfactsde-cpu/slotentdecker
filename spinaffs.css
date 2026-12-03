@@ -1,16 +1,7 @@
-/* SpinAffs offer: extends existing Slotentdecker styling only. */
-.offer-spinaffs .spinaffs-mark {
-  background: radial-gradient(ellipse at top, #244e46, #081a16 75%);
-  border-color: #3cc5a0;
-  color: #b7ffe6;
-}
-.offer-spinaffs .spinaffs-mark span {
-  font-size: 10px;
-  letter-spacing: 1.5px;
-}
-@media (max-width: 600px) {
-  .offer-spinaffs .spinaffs-mark span {
-    font-size: 8px;
-    letter-spacing: 1px;
-  }
-}
+/* Casino-Logos: einheitliche Kacheln; bestehende Website-Styles bleiben erhalten. */
+.casino-mark{position:relative;overflow:hidden;isolation:isolate;flex-shrink:0}
+.casino-mark .casino-logo{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;object-position:center;background:#0a100f;border-radius:6px;z-index:1}
+.casino-mark .casino-logo[hidden]{display:none}
+.offer-spinsino .spinsino-mark{background:radial-gradient(ellipse at top,#13528c,#10132d 75%);border-color:#2388d7;color:#62ead9}
+.offer-spinsino .spinsino-mark span{font-size:10px;letter-spacing:1.5px}
+@media(max-width:600px){.offer-spinsino .spinsino-mark span{font-size:8px;letter-spacing:1px}}
