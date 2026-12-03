@@ -1,0 +1,16 @@
+/* SpinAffs offer: extends existing Slotentdecker styling only. */
+.offer-spinaffs .spinaffs-mark {
+  background: radial-gradient(ellipse at top, #244e46, #081a16 75%);
+  border-color: #3cc5a0;
+  color: #b7ffe6;
+}
+.offer-spinaffs .spinaffs-mark span {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+@media (max-width: 600px) {
+  .offer-spinaffs .spinaffs-mark span {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+}
