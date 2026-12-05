@@ -65,3 +65,5 @@ header{background:#090909f5;border-color:#292929;height:76px}.top-title{color:#f
 .account-panel a.btn.primary{color:#111!important}.account-panel button.btn.glass{color:#fff}
 
 @media(max-width:600px){.top-actions>.age{display:inline-flex}.discord-account{margin-left:0}.hero .buttons{flex-wrap:wrap}}
+
+.discord-cluster{display:flex;align-items:center;gap:10px;margin-left:auto}.hero .buttons{gap:12px}.hero .buttons .btn{min-height:44px}@media(max-width:600px){.discord-cluster .age{display:inline-flex}.discord-account .account-panel{position:absolute;top:calc(100% + 10px);right:0;max-height:70dvh}}
