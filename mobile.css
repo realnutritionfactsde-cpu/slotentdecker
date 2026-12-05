@@ -1,0 +1,35 @@
+/* Mobile layout; desktop rules remain in style.css. */
+.mobile-offers-label{display:none}
+@media(max-width:700px){
+ html{scroll-padding-top:126px}
+ body{font-size:15px}
+ header{height:auto;min-height:108px;padding:12px 16px;display:grid;grid-template-columns:40px minmax(0,1fr);gap:10px 12px;align-items:center}
+ #menu{display:grid;place-items:center;width:40px;height:40px;margin:0;border-color:#444;font-size:18px}
+ .top-title{font-size:15px;letter-spacing:0;line-height:1.2}.top-title span{display:none}
+ .top-actions{grid-column:1/-1;width:100%;margin:0;display:flex;flex-wrap:nowrap;justify-content:space-between;gap:12px;min-width:0}
+ .top-actions>a[target="_blank"]{display:none}
+ .top-actions .offers-shortcut{font-size:12px!important;max-width:none;min-height:40px;text-align:left;white-space:nowrap;gap:0}
+ .top-actions .desktop-offers-label{display:none}.top-actions .mobile-offers-label{display:inline}
+ .discord-cluster{margin:0;gap:8px;flex-shrink:0}.discord-cluster .age{display:inline-flex;width:28px;height:28px;font-size:10px;flex-shrink:0}
+ .discord-account{margin:0}.discord-account summary{min-height:40px;padding:9px 10px;font-size:12px;gap:7px;max-width:210px}
+ .discord-account .account-panel{position:absolute;top:calc(100% + 12px);right:0;width:min(330px,calc(100vw - 32px));max-height:calc(100dvh - 145px);overflow-y:auto;padding:20px}
+ .account-panel .btn,.account-panel .account-giveaway-link{min-height:44px}.account-panel .account-giveaway-link{display:flex;align-items:center}
+ aside{padding:24px 18px;max-width:85vw;height:100dvh;overflow-y:auto}nav a{min-height:46px}.side-bottom{padding-bottom:20px}
+ main{padding:16px 16px 0}.hero{margin-top:0;border-radius:14px;min-height:0}.hero-copy{max-width:100%;padding:24px 22px}.hero-brand{display:none}
+ .hero .eyebrow{font-size:9px;letter-spacing:1.5px;line-height:1.6}.hero h1{font-size:clamp(30px,8.5vw,42px);letter-spacing:-1.2px;margin:18px 0 16px;line-height:1.12;overflow-wrap:normal}
+ .hero h1 em{font-size:clamp(17px,4.7vw,22px);line-height:1.4;margin-top:10px;letter-spacing:-.3px}.hero p{font-size:15px;line-height:1.65;margin:0}
+ .hero .buttons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:22px}.hero .buttons .primary{grid-column:1/-1}
+ .hero .buttons .btn{width:100%;min-width:0;min-height:50px;padding:12px 10px;font-size:13px;line-height:1.4;white-space:normal;text-align:center}
+ .hero-note{font-size:8px;line-height:1.6;letter-spacing:1.2px;margin-top:20px}
+ .giveaway-special{margin:22px 0;padding:22px 20px;gap:20px;grid-template-columns:minmax(0,1fr);border-radius:14px}
+ .giveaway-copy,.giveaway-entry{min-width:0}.giveaway-copy h2{font-size:27px;line-height:1.17;margin:12px 0}.giveaway-copy p{font-size:15px;line-height:1.65}.giveaway-facts{gap:8px}.giveaway-facts span{font-size:12px;line-height:1.5;padding:8px 10px}.giveaway-status{font-size:13px!important}
+ .giveaway-entry{padding:20px 16px;border-radius:10px}.giveaway-prize{font-size:22px}.giveaway-prize strong{font-size:46px}.giveaway-prize span{font-size:11px;letter-spacing:2px}.giveaway-entry li{font-size:14px;line-height:1.6;margin:8px 0}.giveaway-entry .btn{font-size:14px;min-height:48px}.giveaway-entry .text-link{padding:10px 0;min-height:44px;margin-top:6px}
+ .social-grid{grid-template-columns:minmax(0,1fr);margin:22px 0 30px;gap:10px}.social{padding:16px;gap:13px;min-height:94px}.social-icon{width:42px;height:42px}.social h2{font-size:21px}.social small{font-size:9px;letter-spacing:.7px}.social p{font-size:13px}.arrow{margin-left:auto;padding:4px 8px}
+ .section-head{margin:32px 0 16px;align-items:flex-end;gap:12px}.section-head h2{font-size:25px;line-height:1.2}.section-head .eyebrow{font-size:9px;line-height:1.6;letter-spacing:1.3px}.section-head .text-link{font-size:12px;min-height:44px;display:flex;align-items:flex-end}
+ .se-offers-note{font-size:14px!important;line-height:1.7!important}.offer{display:grid;grid-template-columns:76px minmax(0,1fr);align-items:center;gap:18px 14px;padding:20px;border-radius:12px}.offer .winnerz{width:76px;min-width:76px;height:76px}.offer-copy{min-width:0}.offer-copy h3{font-size:22px;line-height:1.2;margin:0 0 7px}.offer-copy p,.offer p{font-size:13px;line-height:1.55}.offer-copy p strong{font-size:15px;line-height:1.55}.offer .btn{grid-column:1/-1;width:100%;min-height:48px;margin:0;font-size:14px}.offer+.offer{margin-top:14px}
+ .media-strip{gap:12px;padding:2px 0 16px;scroll-padding-left:0}.media-card{flex:0 0 90%;border-radius:12px}.media-card .card-copy{min-height:0;padding:16px}.media-card h3{font-size:15px;line-height:1.45}.card-copy small{font-size:9px}.card-copy p{font-size:12px}.reels-strip .media-card{flex-basis:68%;max-width:240px}.reels-strip .card-copy{min-height:0}.section-note{font-size:12px;line-height:1.65;margin-top:10px}
+ .about{padding:22px 0;margin:30px 0;gap:16px}.about img{width:60px;height:60px}.about>div{flex:1;min-width:0}.about h2{font-size:23px;line-height:1.2}.about p{font-size:14px;line-height:1.65}.about .text-link{margin-left:76px;min-height:44px}
+ .business-contact{padding:22px 20px;gap:16px;margin:28px 0;flex-direction:column;align-items:flex-start}.business-contact h2{font-size:23px}.business-contact a{font-size:14px;min-height:44px;display:flex;align-items:center;overflow-wrap:anywhere;max-width:100%}
+ footer{display:block;font-size:12px;line-height:1.7;padding-bottom:24px}footer .text-link{display:inline-flex;align-items:center;min-height:44px}
+}
+@media(max-width:350px){header{padding-left:12px;padding-right:12px}.discord-account summary{font-size:11px;gap:5px;padding:9px 8px}.discord-cluster{gap:6px}main{padding-left:12px;padding-right:12px}.hero-copy{padding:22px 18px}.hero .buttons .btn{font-size:12px}.giveaway-special{padding:20px 16px}.giveaway-copy h2{font-size:25px}.offer{padding:17px;grid-template-columns:66px minmax(0,1fr);gap:16px 12px}.offer .winnerz{width:66px;min-width:66px;height:66px}.offer-copy h3{font-size:20px}.social{padding:14px}}
