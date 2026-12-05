@@ -5,3 +5,8 @@
 .offer-spinsino .spinsino-mark{background:radial-gradient(ellipse at top,#13528c,#10132d 75%);border-color:#2388d7;color:#62ead9}
 .offer-spinsino .spinsino-mark span{font-size:10px;letter-spacing:1.5px}
 @media(max-width:600px){.offer-spinsino .spinsino-mark span{font-size:8px;letter-spacing:1px}}
+
+/* Monochrome adaptation of supplied casino marks. */
+.casino-mark .casino-logo{filter:none;background:#0a100f}.offer-spinsino .spinsino-mark{background:linear-gradient(140deg,#282828,#080808);border-color:#777;color:#eee}
+
+.offer-spinsino .spinsino-mark{background:radial-gradient(ellipse at top,#13528c,#10132d 75%);border-color:#2388d7;color:#62ead9}
