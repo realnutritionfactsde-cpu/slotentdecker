@@ -18,7 +18,7 @@
  main{padding:16px 16px 0}.hero{margin-top:0;border-radius:14px;min-height:0}.hero-copy{max-width:100%;padding:24px 22px}.hero-brand{display:none}
  .hero .eyebrow{font-size:9px;letter-spacing:1.5px;line-height:1.6}.hero h1{font-size:clamp(30px,8.5vw,42px);letter-spacing:-1.2px;margin:18px 0 16px;line-height:1.12;overflow-wrap:normal}
  .hero h1 em{font-size:clamp(17px,4.7vw,22px);line-height:1.4;margin-top:10px;letter-spacing:-.3px}.hero p{font-size:15px;line-height:1.65;margin:0}
- .hero .buttons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:22px}.hero .buttons .primary{grid-column:1/-1}
+ .hero .buttons{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin-top:22px}.hero .buttons .primary{grid-column:1/-1}
  .hero .buttons .btn{width:100%;min-width:0;min-height:50px;padding:12px 10px;font-size:13px;line-height:1.4;white-space:normal;text-align:center}
  .hero-note{font-size:8px;line-height:1.6;letter-spacing:1.2px;margin-top:20px}
  .giveaway-special{margin:22px 0;padding:22px 20px;gap:20px;grid-template-columns:minmax(0,1fr);border-radius:14px}
